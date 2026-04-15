@@ -1,0 +1,9 @@
+api
+core
+db
+models
+nlp
+scrapers
+services
+tests
+workers
